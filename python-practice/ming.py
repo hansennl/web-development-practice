@@ -8,11 +8,11 @@ client = genai.Client(
 
 chat = client.chats.create(model="gemini-2.0-flash")
 
-print("GeoffreyGPT is ready! Type 'exit' to quit.\n")
+print("GeoffreyGPT ready \n")
 
 while True:
     user = input("you: ")
     if user.lower() == "exit":
         break
     reply = chat.send_message(user)
-    print("GeoffreyGPT:", reply.text)
+    print("GeoffreyGPT: ", reply.text)
